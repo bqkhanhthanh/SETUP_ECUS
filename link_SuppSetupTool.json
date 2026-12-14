@@ -1,0 +1,110 @@
+{
+  "java": "https://thaison.vn/tool/Others/Java7u3.exe",
+  "tools": [
+    {
+      "ten": "Ký thuế (dichvucong.gdt.gov.vn)",
+      "links": [
+        "https://thaison.vn/tool/Others/CTSigningHub_1.2.zip",
+        "https://thaison.vn/tool/Others/eSigner_1.1.0_setup.zip"
+      ]
+    },
+    {
+      "ten": "HTKK (bản mới nhất)",
+      "links": [
+        "https://www.gdt.gov.vn/wps/portal/home/hotrokekhai"
+      ]
+    },
+    {
+      "ten": "iTaxViewer",
+      "links": [
+        "https://www.fshare.vn/file/NVAEX82A26CX"
+      ]
+    },
+    {
+      "ten": "Ký CO VCCI",
+      "links": [
+        "https://thaison.vn/tool/Others/Firefox49.exe",
+        "https://thaison.vn/tool/Others/Java7u3_COVCCI.rar"
+      ]
+    },
+    {
+      "ten": "Ký 1 cửa quốc gia (VNSW)",
+      "links": [
+        "https://thaison.vn/tool/Others/Ky_So_1_CUA_QG.zip",
+        "https://thaison.vn/tool/Others/Java7u3_COVCCI.rar"
+      ]
+    },
+    {
+      "ten": "Ký CO (co.moit)",
+      "links": [
+        "https://thaison.vn/tool/Others/MOITSignPlugin_20210628_New.zip"
+      ]
+    },
+    {
+      "ten": "Ký MGH",
+      "links": [
+        "https://thaison.vn/tool/Others/MGH.zip"
+      ]
+    },
+    {
+      "ten": "Ký thuế 24/7",
+      "links": [
+        "https://thaison.vn/tool/Others/SFive-Browser.exe",
+        "https://epayment.customs.gov.vn/epaymentportal/taiPlugin"
+      ]
+    },
+    {
+      "ten": "Ký DVC Quốc gia",
+      "links": [
+        "https://thaison.vn/tool/Others/Signing-agent-20261030-DVC_QUOCGIA.zip",
+        "https://thaison.vn/tool/Others/VNPT-CA%20Plugin_DVC_QUOCGIA.zip"
+      ]
+    },
+    {
+      "ten": "Ký hoá đơn (Einvoice)",
+      "links": [
+        "https://chromewebstore.google.com/detail/einvoice-signing/jedojckniofllhnphffhlhhobpiloaok",
+        "https://einvoice.vn/download/tools/TSD_ESign_Window_10_V2.6.3.exe"
+      ]
+    },
+    {
+      "ten": "EBH",
+      "links": [
+        "https://ebh.vn/Download/EBHSetup23082019.exe",
+        "https://thaison.vn/ecus/ebhupdate40.exe"
+      ]
+    },
+    {
+      "ten": "Ký EBH web",
+      "links": [
+        "https://chromewebstore.google.com/detail/tsd-signing/adegefildodgpipncecpefngkojplkbh",
+        "https://ebh.com.vn/App/NativeApp/Download"
+      ]
+    },
+    {
+      "ten": "Thu phí HCM",
+      "links": [
+        "https://chromewebstore.google.com/detail/ecustsd-signature-on-webs/ljelghodcnccegncomkbfpkacbkagecf",
+        "https://thuphihatang.tphcm.gov.vn/com.ecustsdmx.signonwebsite-tphcm-net46.exe"
+      ],
+      "linksWin7": [
+        "https://chromewebstore.google.com/detail/ecustsd-signature-on-webs/ljelghodcnccegncomkbfpkacbkagecf",
+        "https://thuphihatang.tphcm.gov.vn/com.ecustsdmx.signonwebsite-tphcm-net4.exe"
+      ]
+    },
+    {
+      "ten": "Thu phí HP",
+      "links": [
+        "https://thaison.vn/tool/Others/thuphihaiphong.exe",
+        "https://www.dropbox.com/scl/fi/51m5ossax0fgbviupzjiy/TPHPExt-Manual-v3.rar?rlkey=hwdbki3gtmw2cv0it7updw5gf&st=sf6tn62f&dl=1"
+      ]
+    }
+  ],
+  "linkPhu": {
+    "https://thaison.vn/tool/Others/CTSigningHub_1.2.zip": "https://www.fshare.vn/file/ZBBBFVUF8M4H",
+    "https://thaison.vn/tool/Others/eSigner_1.1.0_setup.zip": "https://www.fshare.vn/file/IGEEHZB7TBQI",
+    "https://thaison.vn/tool/Others/Firefox49.exe": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1APNtG7a4lYikUB6li572dfqL0Cn2Ytv1",
+    "https://thaison.vn/tool/Others/Java7u3_COVCCI.rar": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1ZEbquTzJUEcW7HCrxADWQZb_fHqm6HlG",
+    "https://thaison.vn/tool/Others/Ky_So_1_CUA_QG.zip": "https://vnsw.gov.vn/huongdan/Ky_So_New_Setup.rar"
+  }
+}
