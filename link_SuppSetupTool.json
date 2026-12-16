@@ -42,13 +42,13 @@
       ]
     },
     {
-      "ten": "Ký MGH (Miễn giảm hoàn thuế HQ)",
+      "ten": "Ký MGH",
       "links": [
         "https://thaison.vn/tool/Others/MGH.zip"
       ]
     },
     {
-      "ten": "Ký thuế 24/7 HQ",
+      "ten": "Ký thuế 24/7",
       "links": [
         "https://thaison.vn/tool/Others/SFive-Browser.exe",
         "https://epayment.customs.gov.vn/epaymentportal/taiPlugin"
@@ -62,14 +62,14 @@
       ]
     },
     {
-      "ten": "Ký hoá đơn (Einvoice.com.vn)",
+      "ten": "Ký hoá đơn (Einvoice)",
       "links": [
         "https://chromewebstore.google.com/detail/einvoice-signing/jedojckniofllhnphffhlhhobpiloaok",
         "https://einvoice.vn/download/tools/TSD_ESign_Window_10_V2.6.3.exe"
       ]
     },
     {
-      "ten": "Cài đặt EBH",
+      "ten": "EBH",
       "links": [
         "https://ebh.vn/Download/EBHSetup23082019.exe",
         "https://thaison.vn/ecus/ebhupdate40.exe"
@@ -80,6 +80,12 @@
       "links": [
         "https://chromewebstore.google.com/detail/tsd-signing/adegefildodgpipncecpefngkojplkbh",
         "https://ebh.com.vn/App/NativeApp/Download"
+      ]
+    },
+    {
+      "ten": "Ký đăng ký sử dụng (dksd.customs.gov.vn)",
+      "links": [
+        "https://www.dropbox.com/scl/fi/3ypic2l9k6mjp6xil7o2u/eSign_v20260921.zip?rlkey=hbie4qsorz1k8nvmj0v4ex1qx&st=817lwz5h&dl=1"
       ]
     },
     {
