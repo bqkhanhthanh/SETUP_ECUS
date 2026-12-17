@@ -1,10 +1,17 @@
 {
   "matKhauSha256": "c3160e3801345cd7b525e1cc15fd4c2ac50269778a6390675dfbbeaa0d2402b4",
+  "thuTuTab": [
+    "Cơ bản",
+    "Thuế",
+    "Hải quan",
+    "TSD",
+    "Khác"
+  ],
   "tools": [
     {
       "ten": "IE Tab (Chrome + Edge)",
       "loai": "ietab",
-      "nhom": "Khác",
+      "nhom": "Cơ bản",
       "stt": 1,
       "url": "https://www.ietab.net/enterprise/ietabhelper.msi",
       "idChrome": "hehijbfgiekmjfkfjpbkbammjbdenadd",
@@ -13,7 +20,7 @@
     {
       "ten": "IEability (Chrome + Edge)",
       "loai": "ieability",
-      "nhom": "Khác",
+      "nhom": "Cơ bản",
       "stt": 2,
       "idChrome": "moffahdcgnjnglbepimcggkjacdmpojc",
       "idEdge": "ladagfjapiedpgikoonalfbhldpienih"
@@ -21,7 +28,7 @@
     {
       "ten": "Java 7u3",
       "loai": "java",
-      "nhom": "Khác",
+      "nhom": "Cơ bản",
       "stt": 3,
       "url": "https://thaison.vn/tool/Others/Java7u3.exe"
     },
