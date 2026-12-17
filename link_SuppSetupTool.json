@@ -199,7 +199,7 @@
         "https://www.dropbox.com/scl/fi/51m5ossax0fgbviupzjiy/TPHPExt-Manual-v3.rar?rlkey=hwdbki3gtmw2cv0it7updw5gf&st=sf6tn62f&dl=1"
       ]
     }
-  ], 
+  ],
   "tuyChon": {
     "hoadondientu": {
       "chiChay": "HDDT Plugin Setup.exe"
@@ -221,5 +221,6 @@
     "TPHPExt*": {
       "giaiNenVao": "%SystemDrive%\\TPHPExt"
     }
-  }
+  },
+  "linkPhu": {}
 }
