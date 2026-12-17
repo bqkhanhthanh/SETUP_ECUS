@@ -196,7 +196,8 @@
       "links": [
         "https://thaison.vn/tool/Others/Java8u144.exe"
       ],
-      "stt": 220
+      "stt": 220,
+      "loai": "java"
     }
   ],
   "linkPhu": {
