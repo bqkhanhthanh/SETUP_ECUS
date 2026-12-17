@@ -1,8 +1,8 @@
 {
   "matKhauSha256": "c3160e3801345cd7b525e1cc15fd4c2ac50269778a6390675dfbbeaa0d2402b4",
-  "java": "https://thaison.vn/tool/Others/Java7u3.exe",  
-  "tools": [
- {
+  "java": "https://thaison.vn/tool/Others/Java7u3.exe",
+  "coBan": [
+    {
       "loai": "ietab",
       "ten": "IE Tab (Chrome + Edge)",
       "nhom": "Cơ bản",
@@ -26,7 +26,8 @@
       "stt": 3,
       "url": "https://thaison.vn/tool/Others/Java7u3.exe"
     }
-    
+  ],
+  "tools": [
     {
       "ten": "Ký thuế (dichvucong.gdt.gov.vn)",
       "nhom": "Thuế",
