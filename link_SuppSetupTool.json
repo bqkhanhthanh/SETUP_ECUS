@@ -106,6 +106,14 @@
       ]
     },
     {
+      "ten": "Pm Kiểm dịch",
+      "nhom": "Khác",
+      "stt": 91,
+      "links": [
+        "https://www.dropbox.com/scl/fi/7occ7l6qyi8rzcr0dhlw8/Kiemdich.zip?rlkey=ap9955wfv4k40u4cvu1zq6757&st=8znqi4uq&dl=1"
+      ]
+    },
+    {
       "ten": "Ký MGH",
       "nhom": "Hải quan",
       "stt": 100,
@@ -193,6 +201,10 @@
     "eSign_*": {
       "giaiNenVao": "hoi",
       "moFile": "CertCA.exe"
+    },
+    "Kiemdich_*": {
+      "giaiNenVao": "hoi",
+      "moFile": "Kiemdich\\PQS\\KD.exe"
     },
     "DNaInfo*": {
       "khongCho": true
