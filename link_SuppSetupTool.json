@@ -11,7 +11,7 @@
     {
       "ten": "IE Tab (Chrome + Edge)",
       "loai": "ietab",
-      "nhom": "Cơ bản",
+      "nhom": "Khác",
       "stt": 1,
       "url": "https://www.ietab.net/enterprise/ietabhelper.msi",
       "idChrome": "hehijbfgiekmjfkfjpbkbammjbdenadd",
@@ -20,7 +20,7 @@
     {
       "ten": "IEability (Chrome + Edge)",
       "loai": "ieability",
-      "nhom": "Cơ bản",
+      "nhom": "Khác",
       "stt": 2,
       "idChrome": "moffahdcgnjnglbepimcggkjacdmpojc",
       "idEdge": "ladagfjapiedpgikoonalfbhldpienih"
@@ -28,7 +28,7 @@
     {
       "ten": "Java 7u3",
       "loai": "java",
-      "nhom": "Cơ bản",
+      "nhom": "Khác",
       "stt": 3,
       "url": "https://thaison.vn/tool/Others/Java7u3.exe"
     },
