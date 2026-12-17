@@ -169,9 +169,18 @@
       ]
     },
     {
+      "ten": "Java8u144",
+      "nhom": "Khác",
+      "links": [
+        "https://thaison.vn/tool/Others/Java8u144.exe"
+      ],
+      "stt": 200,
+      "loai": "java"
+    },
+    {
       "ten": "Thu phí HCM",
       "nhom": "Hải quan",
-      "stt": 200,
+      "stt": 210,
       "links": [
         "https://chromewebstore.google.com/detail/ecustsd-signature-on-webs/ljelghodcnccegncomkbfpkacbkagecf",
         "https://thuphihatang.tphcm.gov.vn/com.ecustsdmx.signonwebsite-tphcm-net46.exe"
@@ -184,20 +193,11 @@
     {
       "ten": "Thu phí HP",
       "nhom": "Hải quan",
-      "stt": 210,
+      "stt": 220,
       "links": [
         "https://thaison.vn/tool/Others/thuphihaiphong.exe",
         "https://www.dropbox.com/scl/fi/51m5ossax0fgbviupzjiy/TPHPExt-Manual-v3.rar?rlkey=hwdbki3gtmw2cv0it7updw5gf&st=sf6tn62f&dl=1"
       ]
-    },
-    {
-      "ten": "Java8u144",
-      "nhom": "Khác",
-      "links": [
-        "https://thaison.vn/tool/Others/Java8u144.exe"
-      ],
-      "stt": 220,
-      "loai": "java"
     }
   ],
   "linkPhu": {
