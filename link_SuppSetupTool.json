@@ -1,10 +1,9 @@
 {
   "matKhauSha256": "c3160e3801345cd7b525e1cc15fd4c2ac50269778a6390675dfbbeaa0d2402b4",
-  "java": "https://thaison.vn/tool/Others/Java7u3.exe",
-  "coBan": [
+  "tools": [
     {
-      "loai": "ietab",
       "ten": "IE Tab (Chrome + Edge)",
+      "loai": "ietab",
       "nhom": "Cơ bản",
       "stt": 1,
       "url": "https://www.ietab.net/enterprise/ietabhelper.msi",
@@ -12,22 +11,20 @@
       "idEdge": "npjkkakdacjaihjaoeliacmecofghagh"
     },
     {
-      "loai": "ieability",
       "ten": "IEability (Chrome + Edge)",
+      "loai": "ieability",
       "nhom": "Cơ bản",
       "stt": 2,
       "idChrome": "moffahdcgnjnglbepimcggkjacdmpojc",
       "idEdge": "ladagfjapiedpgikoonalfbhldpienih"
     },
     {
-      "loai": "java",
       "ten": "Java 7u3",
+      "loai": "java",
       "nhom": "Cơ bản",
       "stt": 3,
       "url": "https://thaison.vn/tool/Others/Java7u3.exe"
-    }
-  ],
-  "tools": [
+    },
     {
       "ten": "Ký thuế (dichvucong.gdt.gov.vn)",
       "nhom": "Thuế",
