@@ -204,7 +204,7 @@
     },
     "Kiemdich_*": {
       "giaiNenVao": "hoi",
-      "chiChay": "KD.exe"
+      "moFile": "KD.exe"
     },
     "DNaInfo*": {
       "khongCho": true
