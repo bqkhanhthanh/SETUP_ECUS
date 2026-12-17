@@ -203,7 +203,7 @@
       "moFile": "CertCA.exe"
     },
     "Kiemdich*": {
-      "giaiNenVao": "hoi",
+      "giaiNenVao": "%SystemDrive%\\PQS",
       "moFile": "KD.exe"
     },
     "DNaInfo*": {
