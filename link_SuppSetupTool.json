@@ -98,7 +98,7 @@
         "https://ebh.vn/Download/EBHSetup23082019.exe",
         "https://thaison.vn/ecus/ebhupdate40.exe"
       ],
-      "nhom": "EBH"
+      "nhom": "TSD"
     },
     {
       "ten": "Ký EBH web",
@@ -106,7 +106,7 @@
         "https://chromewebstore.google.com/detail/tsd-signing/adegefildodgpipncecpefngkojplkbh",
         "https://ebh.com.vn/App/NativeApp/Download"
       ],
-      "nhom": "EBH"
+      "nhom": "TSD"
     },
     {
       "ten": "DNaInfo (Đồng Nai Info)",
