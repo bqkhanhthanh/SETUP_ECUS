@@ -1,6 +1,6 @@
 {
-  "matKhauSha256": "c3160e3801345cd7b525e1cc15fd4c2ac50269778a6390675dfbbeaa0d2402b4",
-  "matKhauQuanLySha256": "c3160e3801345cd7b525e1cc15fd4c2ac50269778a6390675dfbbeaa0d2402b4",
+  "matKhauSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+  "matKhauQuanLySha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
   "thuTuTab": [
     "Cơ bản",
     "Thuế",
@@ -224,5 +224,5 @@
       "giaiNenVao": "%SystemDrive%\\TPHPExt"
     }
   },
-  "yeuCauMatKhauKhiMo": false
+  "yeuCauMatKhauKhiMo": true
 }
