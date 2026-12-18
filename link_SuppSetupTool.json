@@ -9,6 +9,10 @@
     "TSD",
     "Khác"
   ],
+  "thongBao": "...",
+  "phienBan": "1.2.0",
+  "sheetWebhookUrl": "https://script.google.com/macros/s/AKfycb.../exec",
+  "sheetSecret": "DOI_KHOA_BI_MAT_CUA_BAN",
   "tools": [
     {
       "ten": "IE Tab (Chrome + Edge)",
