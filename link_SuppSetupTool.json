@@ -1,18 +1,19 @@
 {
   "matKhauSha256": "c3160e3801345cd7b525e1cc15fd4c2ac50269778a6390675dfbbeaa0d2402b4",
+  "matKhauQuanLySha256": "c3160e3801345cd7b525e1cc15fd4c2ac50269778a6390675dfbbeaa0d2402b4",
   "thuTuTab": [
-    "TSD",
-    "Hải quan",
+    "Cơ bản",
     "Thuế",
-    "Khác",
-    "Cơ bản"
+    "Hải quan",
+    "TSD",
+    "Khác"
   ],
   "tools": [
     {
       "ten": "IE Tab (Chrome + Edge)",
       "loai": "ietab",
-      "nhom": "Khác",
-      "stt": 10,
+      "nhom": "Cơ bản",
+      "stt": 1,
       "url": "https://www.ietab.net/enterprise/ietabhelper.msi",
       "idChrome": "hehijbfgiekmjfkfjpbkbammjbdenadd",
       "idEdge": "npjkkakdacjaihjaoeliacmecofghagh"
@@ -20,22 +21,24 @@
     {
       "ten": "IEability (Chrome + Edge)",
       "loai": "ieability",
-      "nhom": "Khác",
-      "stt": 20,
+      "nhom": "Cơ bản",
+      "stt": 2,
       "idChrome": "moffahdcgnjnglbepimcggkjacdmpojc",
       "idEdge": "ladagfjapiedpgikoonalfbhldpienih"
     },
     {
       "ten": "Java 7u3",
       "loai": "java",
-      "nhom": "Khác",
-      "stt": 30,
-      "url": "https://thaison.vn/tool/Others/Java7u3.exe"
+      "nhom": "Cơ bản",
+      "stt": 3,
+      "links": [
+        "https://thaison.vn/tool/Others/Java7u3.exe"
+      ]
     },
     {
       "ten": "Ký thuế (dichvucong.gdt.gov.vn)",
       "nhom": "Thuế",
-      "stt": 40,
+      "stt": 10,
       "links": [
         "https://thaison.vn/tool/Others/CTSigningHub_1.2.zip",
         "https://thaison.vn/tool/Others/eSigner_1.1.0_setup.zip"
@@ -44,7 +47,7 @@
     {
       "ten": "HTKK (bản mới nhất)",
       "nhom": "Thuế",
-      "stt": 50,
+      "stt": 20,
       "links": [
         "https://www.gdt.gov.vn/wps/portal/home/hotrokekhai"
       ]
@@ -52,7 +55,7 @@
     {
       "ten": "iTaxViewer",
       "nhom": "Thuế",
-      "stt": 60,
+      "stt": 30,
       "links": [
         "https://www.fshare.vn/file/NVAEX82A26CX"
       ]
@@ -60,7 +63,7 @@
     {
       "ten": "Ký thuế 24/7",
       "nhom": "Hải quan",
-      "stt": 70,
+      "stt": 40,
       "links": [
         "https://thaison.vn/tool/Others/SFive-Browser.exe",
         "https://epayment.customs.gov.vn/epaymentportal/taiPlugin"
@@ -69,7 +72,7 @@
     {
       "ten": "Ký hoá đơn (Einvoice)",
       "nhom": "TSD",
-      "stt": 80,
+      "stt": 50,
       "links": [
         "https://chromewebstore.google.com/detail/einvoice-signing/jedojckniofllhnphffhlhhobpiloaok",
         "https://einvoice.vn/download/tools/TSD_ESign_Window_10_V2.6.3.exe"
@@ -78,7 +81,7 @@
     {
       "ten": "Ký hoadondientu.gdt.gov.vn",
       "nhom": "Thuế",
-      "stt": 90,
+      "stt": 60,
       "links": [
         "https://thaison.vn/tool/EIVDATA/hoadondientu.zip"
       ]
@@ -86,7 +89,7 @@
     {
       "ten": "Ký CO VCCI",
       "nhom": "Khác",
-      "stt": 100,
+      "stt": 70,
       "links": [
         "https://thaison.vn/tool/Others/Firefox49.exe",
         "https://thaison.vn/tool/Others/Java7u3_COVCCI.rar"
@@ -95,7 +98,7 @@
     {
       "ten": "Ký 1 cửa quốc gia (VNSW)",
       "nhom": "Hải quan",
-      "stt": 110,
+      "stt": 80,
       "links": [
         "https://thaison.vn/tool/Others/Ky_So_1_CUA_QG.zip",
         "https://thaison.vn/tool/Others/Java7u3_COVCCI.rar"
@@ -104,7 +107,7 @@
     {
       "ten": "Ký CO (co.moit)",
       "nhom": "Khác",
-      "stt": 120,
+      "stt": 90,
       "links": [
         "https://thaison.vn/tool/Others/MOITSignPlugin_20210628_New.zip"
       ]
@@ -112,7 +115,7 @@
     {
       "ten": "Pm Kiểm dịch (PQS)",
       "nhom": "Khác",
-      "stt": 130,
+      "stt": 91,
       "links": [
         "https://www.dropbox.com/scl/fi/7occ7l6qyi8rzcr0dhlw8/Kiemdich.zip?rlkey=ap9955wfv4k40u4cvu1zq6757&st=8znqi4uq&dl=1"
       ]
@@ -120,7 +123,7 @@
     {
       "ten": "Ký MGH",
       "nhom": "Hải quan",
-      "stt": 140,
+      "stt": 100,
       "links": [
         "https://thaison.vn/tool/Others/MGH.zip"
       ]
@@ -128,7 +131,7 @@
     {
       "ten": "Ký DVC Quốc gia",
       "nhom": "Khác",
-      "stt": 150,
+      "stt": 110,
       "links": [
         "https://thaison.vn/tool/Others/Signing-agent-20261030-DVC_QUOCGIA.zip",
         "https://thaison.vn/tool/Others/VNPT-CA%20Plugin_DVC_QUOCGIA.zip"
@@ -137,7 +140,7 @@
     {
       "ten": "Ký đăng ký sử dụng (dksd.customs.gov.vn)",
       "nhom": "Hải quan",
-      "stt": 160,
+      "stt": 120,
       "links": [
         "https://www.dropbox.com/scl/fi/3ypic2l9k6mjp6xil7o2u/eSign_v20260921.zip?rlkey=hbie4qsorz1k8nvmj0v4ex1qx&st=817lwz5h&dl=1"
       ]
@@ -145,7 +148,7 @@
     {
       "ten": "Cài đặt EBH",
       "nhom": "TSD",
-      "stt": 170,
+      "stt": 130,
       "links": [
         "https://ebh.vn/Download/EBHSetup23082019.exe",
         "https://thaison.vn/ecus/ebhupdate40.exe"
@@ -154,7 +157,7 @@
     {
       "ten": "Ký EBH web",
       "nhom": "TSD",
-      "stt": 180,
+      "stt": 140,
       "links": [
         "https://chromewebstore.google.com/detail/tsd-signing/adegefildodgpipncecpefngkojplkbh",
         "https://ebh.com.vn/App/NativeApp/Download"
@@ -163,24 +166,15 @@
     {
       "ten": "DNaInfo (Đồng Nai Info)",
       "nhom": "Hải quan",
-      "stt": 190,
+      "stt": 150,
       "links": [
         "https://www.dropbox.com/scl/fi/6yqmo10jevrp5ne6k7ayk/DNaInfo.exe.zip?rlkey=2wnkxj6g0rm7c9zcvz9jhybhi&st=x9azcr3z&dl=1"
       ]
     },
     {
-      "ten": "Java8u144",
-      "nhom": "Khác",
-      "links": [
-        "https://thaison.vn/tool/Others/Java8u144.exe"
-      ],
-      "stt": 200,
-      "loai": "java"
-    },
-    {
       "ten": "Thu phí HCM",
       "nhom": "Hải quan",
-      "stt": 210,
+      "stt": 160,
       "links": [
         "https://chromewebstore.google.com/detail/ecustsd-signature-on-webs/ljelghodcnccegncomkbfpkacbkagecf",
         "https://thuphihatang.tphcm.gov.vn/com.ecustsdmx.signonwebsite-tphcm-net46.exe"
@@ -193,13 +187,20 @@
     {
       "ten": "Thu phí HP",
       "nhom": "Hải quan",
-      "stt": 220,
+      "stt": 170,
       "links": [
         "https://thaison.vn/tool/Others/thuphihaiphong.exe",
         "https://www.dropbox.com/scl/fi/51m5ossax0fgbviupzjiy/TPHPExt-Manual-v3.rar?rlkey=hwdbki3gtmw2cv0it7updw5gf&st=sf6tn62f&dl=1"
       ]
     }
   ],
+  "linkPhu": {
+    "https://thaison.vn/tool/Others/CTSigningHub_1.2.zip": "https://www.fshare.vn/file/ZBBBFVUF8M4H",
+    "https://thaison.vn/tool/Others/eSigner_1.1.0_setup.zip": "https://www.fshare.vn/file/IGEEHZB7TBQI",
+    "https://thaison.vn/tool/Others/Firefox49.exe": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1APNtG7a4lYikUB6li572dfqL0Cn2Ytv1",
+    "https://thaison.vn/tool/Others/Java7u3_COVCCI.rar": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1ZEbquTzJUEcW7HCrxADWQZb_fHqm6HlG",
+    "https://thaison.vn/tool/Others/Ky_So_1_CUA_QG.zip": "https://vnsw.gov.vn/huongdan/Ky_So_New_Setup.rar"
+  },
   "tuyChon": {
     "hoadondientu": {
       "chiChay": "HDDT Plugin Setup.exe"
@@ -221,6 +222,5 @@
     "TPHPExt*": {
       "giaiNenVao": "%SystemDrive%\\TPHPExt"
     }
-  },
-  "linkPhu": {}
+  }
 }
