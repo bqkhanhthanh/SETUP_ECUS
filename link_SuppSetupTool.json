@@ -1,11 +1,11 @@
 {
   "matKhauSha256": "c3160e3801345cd7b525e1cc15fd4c2ac50269778a6390675dfbbeaa0d2402b4",
   "thuTuTab": [
-    "Cơ bản",
-    "Thuế",
-    "Hải quan",
     "TSD",
-    "Khác"
+    "Hải quan",
+    "Thuế",
+    "Khác",
+    "Cơ bản"
   ],
   "tools": [
     {
