@@ -8,8 +8,7 @@
     "Hải quan",
     "TSD",
     "Khác"
-  ],
-  "thongBao": "...",
+  ],  
   "phienBan": "1.0.0",
   "sheetWebhookUrl": "https://script.google.com/macros/s/AKfycbz8Ym-spjpoa_3LtFAUBp263RGLRD_P2HaEVp9hlebc1m3hoCZJRIhbiLd29-iUb7oG3A/exec",
   "sheetSecret": "DOI_KHOA_BI_MAT_CUA_BAN",
