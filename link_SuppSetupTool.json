@@ -192,15 +192,16 @@
         "https://thaison.vn/tool/Others/thuphihaiphong.exe",
         "https://www.dropbox.com/scl/fi/51m5ossax0fgbviupzjiy/TPHPExt-Manual-v3.rar?rlkey=hwdbki3gtmw2cv0it7updw5gf&st=sf6tn62f&dl=1"
       ]
+    },
+    {
+      "ten": "Java8u144",
+      "nhom": "Khác",
+      "links": [
+        "https://thaison.vn/tool/Others/Java8u144.exe"
+      ],
+      "stt": 220
     }
   ],
-  "linkPhu": {
-    "https://thaison.vn/tool/Others/CTSigningHub_1.2.zip": "https://www.fshare.vn/file/ZBBBFVUF8M4H",
-    "https://thaison.vn/tool/Others/eSigner_1.1.0_setup.zip": "https://www.fshare.vn/file/IGEEHZB7TBQI",
-    "https://thaison.vn/tool/Others/Firefox49.exe": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1APNtG7a4lYikUB6li572dfqL0Cn2Ytv1",
-    "https://thaison.vn/tool/Others/Java7u3_COVCCI.rar": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1ZEbquTzJUEcW7HCrxADWQZb_fHqm6HlG",
-    "https://thaison.vn/tool/Others/Ky_So_1_CUA_QG.zip": "https://vnsw.gov.vn/huongdan/Ky_So_New_Setup.rar"
-  },
   "tuyChon": {
     "hoadondientu": {
       "chiChay": "HDDT Plugin Setup.exe"
