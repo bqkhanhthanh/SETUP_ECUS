@@ -17,7 +17,8 @@
       "stt": 10,
       "url": "https://www.ietab.net/enterprise/ietabhelper.msi",
       "idChrome": "hehijbfgiekmjfkfjpbkbammjbdenadd",
-      "idEdge": "npjkkakdacjaihjaoeliacmecofghagh"
+      "idEdge": "npjkkakdacjaihjaoeliacmecofghagh",
+      "hienThi": true
     },
     {
       "ten": "IEability (Chrome + Edge)",
@@ -34,7 +35,8 @@
       "stt": 30,
       "links": [
         "https://thaison.vn/tool/Others/Java7u3.exe"
-      ]
+      ],
+      "hienThi": false
     },
     {
       "ten": "Ký thuế (dichvucong.gdt.gov.vn)",
