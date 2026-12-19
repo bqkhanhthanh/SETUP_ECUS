@@ -1,232 +1,134 @@
-{
-  "matKhauSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
-  "matKhauQuanLySha256": "4cb00868c11942fb27f0e3bd94efc489c8ac3e70cdf6470b4d6b34569dac4c7d",
-  "yeuCauMatKhauKhiMo": false,
-  "thuTuTab": [
-    "Cơ bản",
-    "Thuế",
-    "Hải quan",
-    "TSD",
-    "Khác"
-  ],
-  "sheetWebhookUrl": "https://script.google.com/macros/s/AKfycbw8pZX5zRNTu9-Tf3r_N73220K-ml90LB9Bv3-ZnDkHRo1vwNEIGcasjmuxVZlhza2DPQ/exec",
-  "sheetSecret": "23121986",
-  "tools": [
-    {
-      "ten": "IE Tab (Chrome + Edge)",
-      "loai": "ietab",
-      "nhom": "Khác",
-      "stt": 10,
-      "url": "https://www.ietab.net/enterprise/ietabhelper.msi",
-      "idChrome": "hehijbfgiekmjfkfjpbkbammjbdenadd",
-      "idEdge": "npjkkakdacjaihjaoeliacmecofghagh",
-      "hienThi": true
-    },
-    {
-      "ten": "IEability (Chrome + Edge)",
-      "loai": "ieability",
-      "nhom": "Khác",
-      "stt": 20,
-      "idChrome": "moffahdcgnjnglbepimcggkjacdmpojc",
-      "idEdge": "ladagfjapiedpgikoonalfbhldpienih"
-    },
-    {
-      "ten": "Java 7u3",
-      "loai": "java",
-      "nhom": "Khác",
-      "stt": 30,
-      "links": [
-        "https://thaison.vn/tool/Others/Java7u3.exe"
-      ],
-      "hienThi": true
-    },
-    {
-      "ten": "Ký thuế (dichvucong.gdt.gov.vn)",
-      "nhom": "Thuế",
-      "stt": 40,
-      "links": [
-        "https://thaison.vn/tool/Others/CTSigningHub_1.2.zip",
-        "https://thaison.vn/tool/Others/eSigner_1.1.0_setup.zip"
-      ]
-    },
-    {
-      "ten": "HTKK (bản mới nhất)",
-      "nhom": "Thuế",
-      "stt": 50,
-      "links": [
-        "https://www.gdt.gov.vn/wps/portal/home/hotrokekhai"
-      ]
-    },
-    {
-      "ten": "iTaxViewer",
-      "nhom": "Thuế",
-      "stt": 60,
-      "links": [
-        "https://www.fshare.vn/file/NVAEX82A26CX"
-      ]
-    },
-    {
-      "ten": "Ký thuế 24/7",
-      "nhom": "Hải quan",
-      "stt": 70,
-      "links": [
-        "https://thaison.vn/tool/Others/SFive-Browser.exe",
-        "https://epayment.customs.gov.vn/epaymentportal/taiPlugin"
-      ]
-    },
-    {
-      "ten": "Ký hoá đơn (Einvoice)",
-      "nhom": "TSD",
-      "stt": 80,
-      "links": [
-        "https://chromewebstore.google.com/detail/einvoice-signing/jedojckniofllhnphffhlhhobpiloaok",
-        "https://einvoice.vn/download/tools/TSD_ESign_Window_10_V2.6.3.exe"
-      ]
-    },
-    {
-      "ten": "Ký hoadondientu.gdt.gov.vn",
-      "nhom": "Thuế",
-      "stt": 90,
-      "links": [
-        "https://thaison.vn/tool/EIVDATA/hoadondientu.zip"
-      ]
-    },
-    {
-      "ten": "Ký CO VCCI",
-      "nhom": "Khác",
-      "stt": 100,
-      "links": [
-        "https://thaison.vn/tool/Others/Firefox49.exe",
-        "https://thaison.vn/tool/Others/Java7u3_COVCCI.rar"
-      ]
-    },
-    {
-      "ten": "Ký 1 cửa quốc gia (VNSW)",
-      "nhom": "Hải quan",
-      "stt": 110,
-      "links": [
-        "https://thaison.vn/tool/Others/Ky_So_1_CUA_QG.zip",
-        "https://thaison.vn/tool/Others/Java7u3_COVCCI.rar"
-      ]
-    },
-    {
-      "ten": "Ký CO (co.moit)",
-      "nhom": "Khác",
-      "stt": 120,
-      "links": [
-        "https://thaison.vn/tool/Others/MOITSignPlugin_20210628_New.zip"
-      ]
-    },
-    {
-      "ten": "Pm Kiểm dịch (PQS)",
-      "nhom": "Khác",
-      "stt": 130,
-      "links": [
-        "https://www.dropbox.com/scl/fi/7occ7l6qyi8rzcr0dhlw8/Kiemdich.zip?rlkey=ap9955wfv4k40u4cvu1zq6757&st=8znqi4uq&dl=1"
-      ]
-    },
-    {
-      "ten": "Ký MGH",
-      "nhom": "Hải quan",
-      "stt": 140,
-      "links": [
-        "https://thaison.vn/tool/Others/MGH.zip"
-      ]
-    },
-    {
-      "ten": "Ký DVC Quốc gia",
-      "nhom": "Khác",
-      "stt": 150,
-      "links": [
-        "https://thaison.vn/tool/Others/Signing-agent-20261030-DVC_QUOCGIA.zip",
-        "https://thaison.vn/tool/Others/VNPT-CA%20Plugin_DVC_QUOCGIA.zip"
-      ]
-    },
-    {
-      "ten": "Ký đăng ký sử dụng (dksd.customs.gov.vn)",
-      "nhom": "Hải quan",
-      "stt": 160,
-      "links": [
-        "https://www.dropbox.com/scl/fi/3ypic2l9k6mjp6xil7o2u/eSign_v20260921.zip?rlkey=hbie4qsorz1k8nvmj0v4ex1qx&st=817lwz5h&dl=1"
-      ]
-    },
-    {
-      "ten": "Cài đặt EBH",
-      "nhom": "TSD",
-      "stt": 170,
-      "links": [
-        "https://ebh.vn/Download/EBHSetup23082019.exe",
-        "https://thaison.vn/ecus/ebhupdate40.exe"
-      ]
-    },
-    {
-      "ten": "Ký EBH web",
-      "nhom": "TSD",
-      "stt": 180,
-      "links": [
-        "https://chromewebstore.google.com/detail/tsd-signing/adegefildodgpipncecpefngkojplkbh",
-        "https://ebh.com.vn/App/NativeApp/Download"
-      ]
-    },
-    {
-      "ten": "DNaInfo (Đồng Nai Info)",
-      "nhom": "Hải quan",
-      "stt": 190,
-      "links": [
-        "https://www.dropbox.com/scl/fi/6yqmo10jevrp5ne6k7ayk/DNaInfo.exe.zip?rlkey=2wnkxj6g0rm7c9zcvz9jhybhi&st=x9azcr3z&dl=1"
-      ]
-    },
-    {
-      "ten": "Thu phí HCM",
-      "nhom": "Hải quan",
-      "stt": 200,
-      "links": [
-        "https://chromewebstore.google.com/detail/ecustsd-signature-on-webs/ljelghodcnccegncomkbfpkacbkagecf",
-        "https://thuphihatang.tphcm.gov.vn/com.ecustsdmx.signonwebsite-tphcm-net46.exe"
-      ],
-      "linksWin7": [
-        "https://chromewebstore.google.com/detail/ecustsd-signature-on-webs/ljelghodcnccegncomkbfpkacbkagecf",
-        "https://thuphihatang.tphcm.gov.vn/com.ecustsdmx.signonwebsite-tphcm-net4.exe"
-      ]
-    },
-    {
-      "ten": "Thu phí HP",
-      "nhom": "Hải quan",
-      "stt": 210,
-      "links": [
-        "https://thaison.vn/tool/Others/thuphihaiphong.exe",
-        "https://www.dropbox.com/scl/fi/51m5ossax0fgbviupzjiy/TPHPExt-Manual-v3.rar?rlkey=hwdbki3gtmw2cv0it7updw5gf&st=sf6tn62f&dl=1"
-      ]
-    },
-    {
-      "ten": "Java8u144",
-      "nhom": "Khác",
-      "links": [
-        "https://thaison.vn/tool/Others/Java8u144.exe"
-      ],
-      "stt": 220
+const SHEET_NAME = 'MayMoTool';
+const SECRET = '23121986'; // đổi chuỗi ngẫu nhiên sau khi test xong
+const TZ = 'Asia/Ho_Chi_Minh';
+const DATE_FMT = 'dd/MM/yyyy HH:mm:ss';
+
+function doPost(e) {
+  try {
+    const data = JSON.parse((e && e.postData && e.postData.contents) || '{}');
+    const secret = String(data.secret || '').trim();
+    if (secret !== SECRET) {
+      return jsonOut({ ok: false, error: 'unauthorized' });
     }
-  ],
-  "tuyChon": {
-    "hoadondientu": {
-      "chiChay": "HDDT Plugin Setup.exe"
-    },
-    "eSign_*": {
-      "giaiNenVao": "hoi",
-      "moFile": "CertCA.exe"
-    },
-    "Kiemdich*": {
-      "giaiNenVao": "%SystemDrive%\\PQS",
-      "moFile": "KD.exe"
-    },
-    "DNaInfo*": {
-      "khongCho": true
-    },
-    "com.ecustsdmx.signonwebsite*": {
-      "khongCho": true
-    },
-    "TPHPExt*": {
-      "giaiNenVao": "%SystemDrive%\\TPHPExt"
+
+    const ss = SpreadsheetApp.getActiveSpreadsheet();
+    const sh = ss.getSheetByName(SHEET_NAME) || ss.insertSheet(SHEET_NAME);
+
+    if (data.action === 'set_quyen') {
+      const maMayCanDoi = String(data.maMay || '').trim();
+      const quyenMoi = String(data.quyen || '').trim().toUpperCase();
+      if (!maMayCanDoi || (quyenMoi !== 'CHO_PHEP' && quyenMoi !== 'CHAN')) {
+        return jsonOut({ ok: false, error: 'INVALID_PAYLOAD' });
+      }
+
+      const values = sh.getDataRange().getValues();
+      if (values.length < 2) {
+        return jsonOut({ ok: false, error: 'NOT_FOUND' });
+      }
+
+      const headers = values[0].map(h => String(h || '').trim());
+      const colMa = headers.indexOf('MaMay') >= 0 ? headers.indexOf('MaMay') : 1;
+      const colQuyen = headers.indexOf('Quyen') >= 0 ? headers.indexOf('Quyen') : 8;
+
+      for (let i = 1; i < values.length; i++) {
+        if (String(values[i][colMa] || '').trim() === maMayCanDoi) {
+          sh.getRange(i + 1, colQuyen + 1).setValue(quyenMoi);
+          return jsonOut({ ok: true, maMay: maMayCanDoi, quyen: quyenMoi });
+        }
+      }
+      return jsonOut({ ok: false, error: 'NOT_FOUND' });
     }
+
+    const maMay = String(data.maMay || '').trim();
+    const rows = sh.getDataRange().getValues();
+
+    // Tìm dòng cũ theo MaMay (cột B = index 1), cột I (index 8) lưu quyền: CHO_PHEP / CHAN
+    let quyen = 'CHO_PHEP';
+    let rowIndex = -1;
+    for (let i = 1; i < rows.length; i++) {
+      if (String(rows[i][1] || '').trim() === maMay) {
+        rowIndex = i + 1;
+        const q = String(rows[i][8] || '').trim().toUpperCase();
+        if (q === 'CHAN') quyen = 'CHAN';
+        break;
+      }
+    }
+
+    const now = Utilities.formatDate(new Date(), TZ, DATE_FMT);
+    const record = [
+      now,
+      maMay,
+      String(data.tenMay || ''),
+      String(data.user || ''),
+      String(data.os || ''),
+      String(data.ip || ''),
+      String(data.phienBan || ''),
+      String(data.trangThai || 'MO_TOOL'),
+      quyen
+    ];
+
+    if (rowIndex > 0) {
+      sh.getRange(rowIndex, 1, 1, record.length).setValues([record]);
+    } else {
+      sh.appendRow(record);
+    }
+
+    return jsonOut({ ok: true, quyen: quyen });
+  } catch (err) {
+    return jsonOut({ ok: false, error: String(err) });
   }
+}
+
+function doGet(e) {
+  try {
+    const p = (e && e.parameter) || {};
+    const secret = String(p.secret || '').trim();
+    if (secret !== SECRET) {
+      return jsonOut({
+        ok: false,
+        error: 'UNAUTHORIZED',
+        gotLen: secret.length,
+        expectedLen: SECRET.length
+      });
+    }
+
+    if (p.action === 'list') {
+      const ss = SpreadsheetApp.getActiveSpreadsheet();
+      const sh = ss.getSheetByName(SHEET_NAME) || ss.insertSheet(SHEET_NAME);
+      const values = sh.getDataRange().getValues();
+      if (values.length < 2) {
+        return jsonOut({ ok: true, items: [] });
+      }
+
+      const headers = values.shift().map(h => String(h || '').trim());
+      const items = values
+        .filter(r => r.some(cell => String(cell || '').trim() !== ''))
+        .map(r => {
+          const obj = {};
+          headers.forEach((h, i) => {
+            const raw = r[i];
+            const val = raw instanceof Date
+              ? Utilities.formatDate(raw, TZ, DATE_FMT)
+              : raw;
+            obj[h] = val;
+            if (h.toLowerCase().replace(/\s+/g, '') === 'lancuoi') {
+              obj.LanCuoi = val;
+            }
+          });
+          return obj;
+        });
+
+      return jsonOut({ ok: true, items: items });
+    }
+
+    return jsonOut({ ok: false, error: 'UNKNOWN_ACTION' });
+  } catch (err) {
+    return jsonOut({ ok: false, error: String(err) });
+  }
+}
+
+function jsonOut(obj) {
+  return ContentService
+    .createTextOutput(JSON.stringify(obj))
+    .setMimeType(ContentService.MimeType.JSON);
 }
