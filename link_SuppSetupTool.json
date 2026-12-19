@@ -205,6 +205,15 @@
         "https://thaison.vn/tool/Others/Java8u144.exe"
       ],
       "stt": 220
+    },
+    {
+      "ten": "ECUSSIGN_PRO",
+      "nhom": "TSD",
+      "links": [
+        "https://thaison.vn/ecus/ECUSSIGN_PROPortable.exe"
+      ],
+      "hienThi": true,
+      "stt": 230
     }
   ],
   "tuyChon": {
