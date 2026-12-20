@@ -63,7 +63,8 @@
       "stt": 60,
       "links": [
         "https://www.fshare.vn/file/NVAEX82A26CX"
-      ]
+      ],
+      "hienThi": true
     },
     {
       "ten": "Ký thuế 24/7",
@@ -71,8 +72,9 @@
       "stt": 70,
       "links": [
         "https://thaison.vn/tool/Others/SFive-Browser.exe",
-        "https://epayment.customs.gov.vn/epaymentportal/taiPlugin"
-      ]
+        "https://www.dropbox.com/scl/fi/3ux4ue1vfoi0tfn3l2gpt/Digital-Signature-Plugin-Setup-1.5.0.4.exe?rlkey=vhgtg1yk51j2cz4fel57kmjqv&st=h5c1hb2a&dl=1"
+      ],
+      "hienThi": true
     },
     {
       "ten": "Ký hoá đơn (Einvoice)",
