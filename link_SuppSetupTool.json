@@ -28,7 +28,8 @@
       "nhom": "Khác",
       "stt": 20,
       "idChrome": "moffahdcgnjnglbepimcggkjacdmpojc",
-      "idEdge": "ladagfjapiedpgikoonalfbhldpienih"
+      "idEdge": "ladagfjapiedpgikoonalfbhldpienih",
+      "hienThi": true
     },
     {
       "ten": "Java 7u3",
@@ -55,7 +56,8 @@
       "stt": 50,
       "links": [
         "https://www.gdt.gov.vn/wps/portal/home/hotrokekhai"
-      ]
+      ],
+      "hienThi": true
     },
     {
       "ten": "iTaxViewer",
@@ -82,7 +84,8 @@
       "links": [
         "https://chromewebstore.google.com/detail/einvoice-signing/jedojckniofllhnphffhlhhobpiloaok",
         "https://einvoice.vn/download/tools/TSD_ESign_Window_10_V2.6.3.exe"
-      ]
+      ],
+      "hienThi": true
     },
     {
       "ten": "Ký hoadondientu.gdt.gov.vn",
@@ -90,16 +93,17 @@
       "stt": 90,
       "links": [
         "https://thaison.vn/tool/EIVDATA/hoadondientu.zip"
-      ]
+      ],
+      "hienThi": true
     },
     {
       "ten": "Ký CO VCCI",
       "nhom": "Khác",
       "stt": 100,
       "links": [
-        "https://thaison.vn/tool/Others/Firefox49.exe",
         "https://thaison.vn/tool/Others/Java7u3_COVCCI.rar"
-      ]
+      ],
+      "hienThi": true
     },
     {
       "ten": "Ký 1 cửa quốc gia (VNSW)",
@@ -224,6 +228,15 @@
       ],
       "hienThi": true,
       "stt": 240
+    },
+    {
+      "ten": "Firefox49",
+      "nhom": "Khác",
+      "links": [
+        "https://thaison.vn/tool/Others/Firefox49.exe"
+      ],
+      "hienThi": true,
+      "stt": 250
     }
   ],
   "tuyChon": {
