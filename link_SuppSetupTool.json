@@ -130,7 +130,8 @@
       "links": [
         "https://thaison.vn/tool/Others/Ky_So_1_CUA_QG.zip",
         "https://thaison.vn/tool/Others/Java7u3_COVCCI.rar"
-      ]
+      ],
+      "hienThi": true
     },
     {
       "ten": "Ký CO (co.moit)",
@@ -248,6 +249,15 @@
       ],
       "hienThi": false,
       "stt": 250
+    },
+    {
+      "ten": "Ký Bộ NNPTNT",
+      "nhom": "Khác",
+      "links": [
+        "https://thaison.vn/tool/Others/esign_setup_mard.zip"
+      ],
+      "hienThi": true,
+      "stt": 260
     }
   ],
   "tuyChon": {
@@ -255,7 +265,7 @@
       "chiChay": "HDDT Plugin Setup.exe"
     },
     "eSign_*": {
-      "giaiNenVao": "hoi",
+      "giaiNenVao": "%SystemDrive%\\esign_setup_mard",
       "moFile": "CertCA.exe"
     },
     "Kiemdich*": {
