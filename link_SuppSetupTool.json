@@ -264,9 +264,8 @@
     "hoadondientu": {
       "chiChay": "HDDT Plugin Setup.exe"
     },
-    "eSign_*": {
-      "giaiNenVao": "%SystemDrive%\\esign_setup_mard",
-      "moFile": "CertCA.exe"
+    "mard-esign-setup.exe": {
+      "giaiNenVao": "%SystemDrive%\\esign_setup_mard"
     },
     "Kiemdich*": {
       "giaiNenVao": "%SystemDrive%\\PQS",
