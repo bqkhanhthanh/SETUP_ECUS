@@ -4,9 +4,9 @@
   "yeuCauMatKhauKhiMo": false,
   "thuTuTab": [
     "Cơ bản",
+    "TSD",
     "Thuế",
     "Hải quan",
-    "TSD",
     "Khác"
   ],
   "sheetWebhookUrl": "https://script.google.com/macros/s/AKfycbzPExTgRmiWdkXMa-PJtObsWsyvL9J43hKhOS2PfyeDM-ZKB_dQzNR2E5cKHKBYQnN65A/exec",
