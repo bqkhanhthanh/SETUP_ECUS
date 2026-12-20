@@ -48,7 +48,8 @@
       "links": [
         "https://thaison.vn/tool/Others/CTSigningHub_1.2.zip",
         "https://thaison.vn/tool/Others/eSigner_1.1.0_setup.zip"
-      ]
+      ],
+      "hienThi": true
     },
     {
       "ten": "HTKK (bản mới nhất)",
@@ -279,6 +280,9 @@
     },
     "TPHPExt*": {
       "giaiNenVao": "%SystemDrive%\\TPHPExt"
+    },
+    "esign_setup_mard": {
+      "giaiNenVao": "\\esign_setup_mard"
     }
   }
 }
