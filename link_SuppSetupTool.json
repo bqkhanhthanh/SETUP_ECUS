@@ -179,9 +179,18 @@
       "hienThi": true
     },
     {
+      "ten": "Ký DVC Quốc gia (VNPT plugin)",
+      "nhom": "Khác",
+      "links": [
+        "https://thaison.vn/tool/Others/VNPT-CA%20Plugin_DVC_QUOCGIA.zip"
+      ],
+      "hienThi": true,
+      "stt": 190
+    },
+    {
       "ten": "Ký đăng ký sử dụng (dksd.customs.gov.vn)",
       "nhom": "Hải quan",
-      "stt": 190,
+      "stt": 200,
       "links": [
         "https://www.dropbox.com/scl/fi/3ypic2l9k6mjp6xil7o2u/eSign_v20260921.zip?rlkey=hbie4qsorz1k8nvmj0v4ex1qx&st=817lwz5h&dl=1"
       ],
@@ -190,7 +199,7 @@
     {
       "ten": "Cài đặt EBH",
       "nhom": "TSD",
-      "stt": 200,
+      "stt": 210,
       "links": [
         "https://ebh.vn/Download/EBHSetup23082019.exe",
         "https://thaison.vn/ecus/ebhupdate40.exe"
@@ -200,7 +209,7 @@
     {
       "ten": "Ký EBH web",
       "nhom": "TSD",
-      "stt": 210,
+      "stt": 220,
       "links": [
         "https://chromewebstore.google.com/detail/tsd-signing/adegefildodgpipncecpefngkojplkbh",
         "https://ebh.com.vn/App/NativeApp/Download"
@@ -210,7 +219,7 @@
     {
       "ten": "DNaInfo (Đồng Nai Info)",
       "nhom": "Hải quan",
-      "stt": 220,
+      "stt": 230,
       "links": [
         "https://www.dropbox.com/scl/fi/6yqmo10jevrp5ne6k7ayk/DNaInfo.exe.zip?rlkey=2wnkxj6g0rm7c9zcvz9jhybhi&st=x9azcr3z&dl=1"
       ],
@@ -219,7 +228,7 @@
     {
       "ten": "Thu phí HCM",
       "nhom": "Hải quan",
-      "stt": 230,
+      "stt": 240,
       "links": [
         "https://chromewebstore.google.com/detail/ecustsd-signature-on-webs/ljelghodcnccegncomkbfpkacbkagecf",
         "https://thuphihatang.tphcm.gov.vn/com.ecustsdmx.signonwebsite-tphcm-net46.exe"
@@ -233,7 +242,7 @@
     {
       "ten": "Thu phí HP",
       "nhom": "Hải quan",
-      "stt": 240,
+      "stt": 250,
       "links": [
         "https://thaison.vn/tool/Others/thuphihaiphong.exe",
         "https://www.dropbox.com/scl/fi/51m5ossax0fgbviupzjiy/TPHPExt-Manual-v3.rar?rlkey=hwdbki3gtmw2cv0it7updw5gf&st=sf6tn62f&dl=1"
@@ -247,22 +256,13 @@
         "https://thaison.vn/ecus/ECUSSIGN_PROPortable.exe"
       ],
       "hienThi": true,
-      "stt": 250
+      "stt": 260
     },
     {
       "ten": "Ký Bộ NNPTNT",
       "nhom": "Khác",
       "links": [
         "https://thaison.vn/tool/Others/esign_setup_mard.zip"
-      ],
-      "hienThi": true,
-      "stt": 260
-    },
-    {
-      "ten": "Ký DVC Quốc gia (VNPT plugin)",
-      "nhom": "Khác",
-      "links": [
-        "https://thaison.vn/tool/Others/VNPT-CA%20Plugin_DVC_QUOCGIA.zip"
       ],
       "hienThi": true,
       "stt": 270
