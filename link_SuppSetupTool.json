@@ -175,8 +175,7 @@
       "nhom": "Khác",
       "stt": 180,
       "links": [
-        "https://thaison.vn/tool/Others/Signing-agent-20261030-DVC_QUOCGIA.zip",
-        "https://thaison.vn/tool/Others/VNPT-CA%20Plugin_DVC_QUOCGIA.zip"
+        "https://thaison.vn/tool/Others/Signing-agent-20261030-DVC_QUOCGIA.zip"
       ],
       "hienThi": true
     },
@@ -259,6 +258,15 @@
       ],
       "hienThi": true,
       "stt": 260
+    },
+    {
+      "ten": "Ký DVC Quốc gia (VNPT plugin)",
+      "nhom": "Khác",
+      "links": [
+        "https://thaison.vn/tool/Others/VNPT-CA%20Plugin_DVC_QUOCGIA.zip"
+      ],
+      "hienThi": true,
+      "stt": 270
     }
   ],
   "tuyChon": {
