@@ -289,7 +289,7 @@
       "giaiNenVao": "%SystemDrive%\\TPHPExt"
     },
     "esign_setup_mard": {
-      "giaiNenVao": "\\esign_setup_mard"
+      "giaiNenVao": "%SystemDrive%\\esign_setup_mard"
     },
     "eSign_v20260921": {
       "giaiNenVao": "%SystemDrive%\\eSign_v20260921"
