@@ -5,9 +5,9 @@
   "thuTuTab": [
     "Cơ bản",
     "Khác",
-    "TSD",
+    "Hải quan",
     "Thuế",
-    "Hải quan"
+    "TSD"
   ],
   "sheetWebhookUrl": "https://script.google.com/macros/s/AKfycbzPExTgRmiWdkXMa-PJtObsWsyvL9J43hKhOS2PfyeDM-ZKB_dQzNR2E5cKHKBYQnN65A/exec",
   "sheetSecret": "23121986",
