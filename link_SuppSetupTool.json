@@ -170,7 +170,7 @@
       "hienThi": true
     },
     {
-      "ten": "Ký DVC ( https://dichvucong.gov.vn)",
+      "ten": "Ký DVC (dichvucong.gov.vn)",
       "nhom": "Khác",
       "stt": 180,
       "links": [
@@ -179,7 +179,7 @@
       "hienThi": true
     },
     {
-      "ten": "Ký DVC (https://dichvucong.gov.vn) VNPT",
+      "ten": "Ký DVC (dichvucong.gov.vn) VNPT",
       "nhom": "Khác",
       "links": [
         "https://thaison.vn/tool/Others/VNPT-CA%20Plugin_DVC_QUOCGIA.zip"
