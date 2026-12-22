@@ -4,10 +4,10 @@
   "yeuCauMatKhauKhiMo": false,
   "thuTuTab": [
     "Cơ bản",
+    "Khác",
     "TSD",
     "Thuế",
-    "Hải quan",
-    "Khác"
+    "Hải quan"
   ],
   "sheetWebhookUrl": "https://script.google.com/macros/s/AKfycbzPExTgRmiWdkXMa-PJtObsWsyvL9J43hKhOS2PfyeDM-ZKB_dQzNR2E5cKHKBYQnN65A/exec",
   "sheetSecret": "23121986",
