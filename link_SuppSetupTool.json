@@ -266,6 +266,15 @@
       ],
       "hienThi": true,
       "stt": 270
+    },
+    {
+      "ten": "vSignPDF_3.1.9",
+      "nhom": "Khác",
+      "links": [
+        "https://thaison.vn/tool/Others/vSignPDF_3.1.9.zip"
+      ],
+      "hienThi": true,
+      "stt": 280
     }
   ],
   "tuyChon": {
@@ -293,6 +302,9 @@
     },
     "eSign_v20260921": {
       "giaiNenVao": "%SystemDrive%\\eSign_v20260921"
+    },
+    "vSignPDF_3.1.9": {
+      "giaiNenVao": "%SystemDrive%\\vSignPDF_3.1.9"
     }
   }
 }
