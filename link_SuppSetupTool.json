@@ -52,7 +52,7 @@
       "hienThi": true
     },
     {
-      "ten": "HTKK (bản mới nhất)",
+      "ten": "HTKK (bản mới nhất), tải trong trình duyệt",
       "nhom": "Thuế",
       "stt": 50,
       "links": [
@@ -61,7 +61,7 @@
       "hienThi": true
     },
     {
-      "ten": "iTaxViewer",
+      "ten": "iTaxViewer (tải trong trình duyệt)",
       "nhom": "Thuế",
       "stt": 60,
       "links": [
