@@ -325,7 +325,9 @@
       "giaiNenVao": "%SystemDrive%\\vSignPDF_3.1.9"
     },
     "HTKK_5.8.9_signed": {
-      "chiChay": "setup.exe"
+      "chiChay": "setup.exe",
+      "moFile": "1",
+      "khongCho": true
     }
   }
 }
