@@ -58,7 +58,7 @@
       "links": [
         "https://www.gdt.gov.vn/wps/portal/home/hotrokekhai"
       ],
-      "hienThi": true
+      "hienThi": false
     },
     {
       "ten": "iTaxViewer",
@@ -284,6 +284,15 @@
       ],
       "hienThi": true,
       "stt": 290
+    },
+    {
+      "ten": "HTKK",
+      "nhom": "Thuế",
+      "links": [
+        "https://www.dropbox.com/scl/fi/n2lv10sae7gk0f3nb58k9/HTKK_5.8.9_signed.rar?rlkey=ji7i45yhq7hzz71ip7brxfalz&st=vft22upv&dl=0"
+      ],
+      "hienThi": true,
+      "stt": 300
     }
   ],
   "tuyChon": {
@@ -314,6 +323,9 @@
     },
     "vSignPDF_3.1.9": {
       "giaiNenVao": "%SystemDrive%\\vSignPDF_3.1.9"
+    },
+    "HTKK_5.8.9_signed": {
+      "chiChay": "setup.exe"
     }
   }
 }
